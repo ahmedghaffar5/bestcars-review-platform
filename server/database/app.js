@@ -45,7 +45,7 @@ mongoose.set('strictQuery', false);
 
 mongoose.connect(mongoUri)
   .then(() => {
-    console.log(`Connected to MongoDB at ${mongoUri}`);
+    console.log('Connected to MongoDB successfully');
     return seedDatabase();
   })
   .catch((error) => {
